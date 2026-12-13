@@ -1,3 +1,13 @@
+# TOI-2431 b - Checkpoint 1
+
+-**Target:** 'TOI-2431 b' (host star: 'TOI-2431 b' (host star: 'TOI-2431', TESS SPOC 120s cadence, short orbital period ~0.224 days)
+-**headline observations:** Plotted TESS SPOC 120s light curve ('Flux [e- s-1]' vs. 'Time - 2457000 [BT JD days]') showing flux around ~24,725-24,825 e-/s and a data gap near BTJD ~2156-2158.
+-**Figure:** ![TOI-2431 Light Curve](toi2431_lightcurve.png)
+-**How to reproduce:** Open'notebook/01_download_and_plot.ipynb' in Google Colab and run the setup and target plotting cells for 'TOI-2431' ('mission="TESS"','author="SPOC"','exptime=120').
+
+---
+
+
 # Exoplanet Transit Detection: Winter Project
 
 **Astronomy Club · 4-week winter project · open to all UG and PG students · no experience required**
